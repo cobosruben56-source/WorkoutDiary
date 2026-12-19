@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MauiApp1.Views.WorkoutPage"
+             Title="Log session"
+             BackgroundColor="#F4F6F5">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="18,12,18,28" Spacing="12">
+
+            <Label x:Name="DayLabel"
+                   FontSize="21"
+                   FontAttributes="Bold"
+                   TextColor="#20252D" />
+
+            <Label Text="Four fields per set: weight (kg), reps, RIR 0–5 (or RPE 6–10), technique. Tap the technique button to mark a set as degraded."
+                   FontSize="12"
+                   TextColor="#737B87" />
+
+            <VerticalStackLayout x:Name="ExerciseList" Spacing="12" />
+
+            <Label x:Name="ErrorLabel"
+                   FontSize="12"
+                   TextColor="#B4543A"
+                   IsVisible="False" />
+
+            <Button x:Name="SaveButton"
+                    Text="Save session"
+                    Clicked="OnSaveClicked"
+                    BackgroundColor="#3D6F5B"
+                    TextColor="White"
+                    CornerRadius="12"
+                    HeightRequest="48"
+                    FontAttributes="Bold"
+                    FontSize="15"
+                    Margin="0,6,0,0" />
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

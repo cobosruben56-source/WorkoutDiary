@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MauiApp1.Views.SummaryPage"
+             Title="Session summary"
+             BackgroundColor="#F4F6F5">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="18,12,18,28" Spacing="12">
+
+            <Label x:Name="DayLabel"
+                   FontSize="21"
+                   FontAttributes="Bold"
+                   TextColor="#20252D" />
+
+            <Label x:Name="DateLabel"
+                   FontSize="13"
+                   TextColor="#737B87" />
+
+            <Grid x:Name="MetricsGrid"
+                  ColumnDefinitions="*,*"
+                  ColumnSpacing="8"
+                  Margin="0,4,0,0" />
+
+            <Label Text="Progression suggestions"
+                   FontSize="16"
+                   FontAttributes="Bold"
+                   TextColor="#20252D"
+                   Margin="0,10,0,0" />
+
+            <Border x:Name="SuggestionCard">
+                <VerticalStackLayout x:Name="SuggestionList" Spacing="12" />
+            </Border>
+
+            <VerticalStackLayout x:Name="AlertSection" Spacing="8" IsVisible="False">
+                <Label Text="Technique alerts"
+                       FontSize="16"
+                       FontAttributes="Bold"
+                       TextColor="#20252D"
+                       Margin="0,6,0,0" />
+                <Border x:Name="AlertCard">
+                    <VerticalStackLayout x:Name="AlertList" Spacing="8" />
+                </Border>
+            </VerticalStackLayout>
+
+            <Button x:Name="DoneButton"
+                    Text="Done"
+                    Clicked="OnDoneClicked"
+                    BackgroundColor="#3D6F5B"
+                    TextColor="White"
+                    CornerRadius="12"
+                    HeightRequest="48"
+                    FontAttributes="Bold"
+                    FontSize="15"
+                    Margin="0,10,0,0" />
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

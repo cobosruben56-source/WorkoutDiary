@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MauiApp1.Views.DashboardPage"
+             Title="Workout Diary"
+             BackgroundColor="#F4F6F5">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="18,12,18,28" Spacing="12">
+
+            <Label Text="ECN 5-Day Training Diary"
+                   FontSize="23"
+                   FontAttributes="Bold"
+                   TextColor="#20252D" />
+
+            <Label x:Name="WeekLabel"
+                   FontSize="13"
+                   TextColor="#737B87" />
+
+            <Grid x:Name="MetricsGrid"
+                  ColumnDefinitions="*,*,*"
+                  ColumnSpacing="8"
+                  Margin="0,4,0,0" />
+
+            <Label Text="Start a session"
+                   FontSize="16"
+                   FontAttributes="Bold"
+                   TextColor="#20252D"
+                   Margin="0,10,0,0" />
+
+            <VerticalStackLayout x:Name="DayList" Spacing="10" />
+
+            <Label Text="This week's effective sets"
+                   FontSize="16"
+                   FontAttributes="Bold"
+                   TextColor="#20252D"
+                   Margin="0,10,0,0" />
+
+            <Border x:Name="VolumeCard" IsVisible="False">
+                <VerticalStackLayout x:Name="VolumeList" Spacing="10" />
+            </Border>
+
+            <Label x:Name="EmptyVolumeLabel"
+                   Text="No effective sets recorded this week yet."
+                   FontSize="13"
+                   TextColor="#737B87" />
+
+            <VerticalStackLayout x:Name="AlertList" Spacing="8" />
+
+            <Label Text="Recent sessions"
+                   FontSize="16"
+                   FontAttributes="Bold"
+                   TextColor="#20252D"
+                   Margin="0,10,0,0" />
+
+            <Border x:Name="RecentCard" IsVisible="False">
+                <VerticalStackLayout x:Name="RecentList" Spacing="8" />
+            </Border>
+
+            <Label x:Name="EmptyRecentLabel"
+                   Text="Nothing logged yet. Pick a day above to start."
+                   FontSize="13"
+                   TextColor="#737B87" />
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>
