@@ -1,5 +1,19 @@
 # Workout Diary
 
+<p align="center">
+  <a href="https://github.com/cobosruben56-source/WorkoutDiary/releases/download/v1.0.0/WorkoutDiary-1.0.0-android.apk">
+    <img alt="Download for Android" src="https://img.shields.io/badge/Download-Android%20APK-3DDC84?style=for-the-badge&logo=android&logoColor=white">
+  </a>
+  <a href="https://github.com/cobosruben56-source/WorkoutDiary/releases/download/v1.0.0/WorkoutDiary-1.0.0-windows-x64.zip">
+    <img alt="Download for Windows" src="https://img.shields.io/badge/Download-Windows%20x64-0078D4?style=for-the-badge&logo=windows&logoColor=white">
+  </a>
+  <a href="https://github.com/cobosruben56-source/WorkoutDiary/releases/download/v1.0.0/WorkoutDiary-1.0.0-linux-x64.tar.gz">
+    <img alt="Download for Linux" src="https://img.shields.io/badge/Download-Linux%20x64-FCC624?style=for-the-badge&logo=linux&logoColor=black">
+  </a>
+</p>
+
+<p align="center"><sub>Latest release: <a href="https://github.com/cobosruben56-source/WorkoutDiary/releases/tag/v1.0.0">v1.0.0</a> · Android 7.0+ · Windows x64 · Linux x64</sub></p>
+
 Workout Diary is a training journal for the **ECN 5-Day** plan. The repository contains two front ends that apply the same training rules and store sessions as JSON:
 
 - **`MauiApp1/`** — .NET MAUI **Android** app (Dashboard → Log session → Session summary).
@@ -84,6 +98,16 @@ MauiApp1/                     .NET MAUI Android app
 ## Getting started
 
 Requires the **.NET 11 SDK**.
+
+### Prebuilt downloads
+
+Grab a ready-to-run build from the [latest release](https://github.com/cobosruben56-source/WorkoutDiary/releases/latest):
+
+| Platform | File | Notes |
+| --- | --- | --- |
+| Android | [`WorkoutDiary-1.0.0-android.apk`](https://github.com/cobosruben56-source/WorkoutDiary/releases/download/v1.0.0/WorkoutDiary-1.0.0-android.apk) | 27.4 MB · arm64 + x64 · Android 7.0+ |
+| Windows x64 | [`WorkoutDiary-1.0.0-windows-x64.zip`](https://github.com/cobosruben56-source/WorkoutDiary/releases/download/v1.0.0/WorkoutDiary-1.0.0-windows-x64.zip) | 46 MB · self-contained, no .NET install needed |
+| Linux x64 | [`WorkoutDiary-1.0.0-linux-x64.tar.gz`](https://github.com/cobosruben56-source/WorkoutDiary/releases/download/v1.0.0/WorkoutDiary-1.0.0-linux-x64.tar.gz) | 42.5 MB · self-contained, X11 or Wayland |
 
 ### Desktop (Windows / Linux)
 
