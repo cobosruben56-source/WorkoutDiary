@@ -47,7 +47,7 @@ public class DayPlan
 
 public class WeeklyPlan
 {
-    public string Name { get; set; } = "ECN 5-Day";
+    public string Name { get; set; } = "5-Day";
     public List<DayPlan> Days { get; } = new();
 
     public DayPlan GetDay(int dayNumber) =>

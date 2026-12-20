@@ -68,7 +68,7 @@ namespace WorkoutDiary.Models
 
     public class WeeklyPlan
     {
-        public string Name { get; set; } = "ECN 5-Day";
+        public string Name { get; set; } = "5-Day";
         public List<DayPlan> Days { get; } = new();
 
         public DayPlan GetDay(int dayNumber) =>
@@ -294,7 +294,7 @@ namespace WorkoutDiary.Data
     {
         public static WeeklyPlan Create()
         {
-            var plan = new WeeklyPlan { Name = "ECN 5-Day" };
+            var plan = new WeeklyPlan { Name = "5-Day" };
 
             plan.Days.Add(BuildDay(1, "D1 – Push Force", new[]
             {
@@ -408,7 +408,7 @@ namespace WorkoutDiary.UI
             while (true)
             {
                 Console.WriteLine();
-                Console.WriteLine("=== ECN 5-Day Training Diary ===");
+                Console.WriteLine("=== Workout Diary ===");
                 Console.WriteLine("1) New session");
                 Console.WriteLine("2) Weekly summary");
                 Console.WriteLine("0) Exit");

@@ -8,7 +8,7 @@
     <ScrollView>
         <VerticalStackLayout Padding="18,12,18,28" Spacing="12">
 
-            <Label Text="ECN 5-Day Training Diary"
+            <Label Text="5-Day Training Diary"
                    FontSize="23"
                    FontAttributes="Bold"
                    TextColor="#20252D" />

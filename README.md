@@ -14,14 +14,14 @@
 
 <p align="center"><sub>Latest release: <a href="https://github.com/cobosruben56-source/WorkoutDiary/releases/tag/v1.0.0">v1.0.0</a> · Android 7.0+ · Windows x64 · Linux x64</sub></p>
 
-Workout Diary is a training journal for the **ECN 5-Day** plan. The repository contains two front ends that apply the same training rules and store sessions as JSON:
+Workout Diary is a training journal for a **5-day** training plan. The repository contains two front ends that apply the same training rules and store sessions as JSON:
 
 - **`MauiApp1/`** — .NET MAUI **Android** app (Dashboard → Log session → Session summary).
 - **`WorkoutDiary/`** — Avalonia desktop app for **Windows and Linux** (Overview, New workout, Weekly summary).
 
 ## Features
 
-- Fixed 5-day ECN split: 5 sessions, 69 working sets per week.
+- Fixed 5-day split: 5 sessions, 69 working sets per week.
 - Per-set logging with four fields: **weight (kg)**, **reps**, **RIR 0–5** (or **RPE 6–10**, converted automatically via `RPE = 10 − RIR`) and **technique** (`OK` / `Degraded`).
 - **Effective set** rule: `RIR ≤ 3` and clean technique.
 - **Progression suggestions** after every session, per exercise.
@@ -84,7 +84,7 @@ MauiApp1/                     .NET MAUI Android app
   Models/Models.cs            plan, session, set, suggestion models
   Services/WorkoutServices.cs progression, volume and alert services
   Services/WeekMath.cs        Monday-based week range
-  Data/DefaultPlanFactory.cs  ECN 5-day plan
+  Data/DefaultPlanFactory.cs  5-day plan
   Data/WorkoutRepository.cs   JSON repository
   Views/DashboardPage.xaml(.cs)
   Views/WorkoutPage.xaml(.cs)

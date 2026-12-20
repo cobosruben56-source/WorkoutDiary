@@ -6,7 +6,7 @@ public static class DefaultPlanFactory
 {
     public static WeeklyPlan Create()
     {
-        var plan = new WeeklyPlan { Name = "ECN 5-Day" };
+        var plan = new WeeklyPlan { Name = "5-Day" };
 
         plan.Days.Add(BuildDay(1, "D1 – Push Force", new[]
         {
